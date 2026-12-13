@@ -2,7 +2,8 @@
   "name": "ClauseFlow",
   "image": "mcr.microsoft.com/devcontainers/dotnet:10.0",
   "features": {
-    "ghcr.io/devcontainers/features/docker-in-docker:2": { "moby": false }
+    "ghcr.io/devcontainers/features/docker-in-docker:2": { "moby": false },
+    "ghcr.io/devcontainers/features/sshd:1": {}
   },
   "forwardPorts": [5080]
 }
