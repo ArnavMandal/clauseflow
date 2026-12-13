@@ -1,0 +1,23 @@
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement ("Agreement") is entered into between Northwind Analytics LLC ("Provider") and Contoso Retail Inc. ("Customer").
+
+1. Term and Renewal
+
+The initial term of this Agreement is twelve months from the Effective Date. This Agreement renews annually for successive one-year terms unless either party provides written notice of cancellation at least 30 days before expiration of the then-current term.
+
+2. Fees and Payment
+
+Customer shall pay all undisputed invoices within thirty (30) days of invoice receipt. Overdue amounts accrue interest at 1.5% per month until paid.
+
+3. Termination
+
+Provider may terminate this Agreement for convenience upon 15 days' written notice to Customer. Either party may terminate this Agreement if the other party materially breaches it and fails to cure the breach.
+
+4. Acceptance
+
+Customer must report any defects in the deliverables within 5 business days of delivery, after which the deliverables are deemed accepted.
+
+5. Indemnification and Liability
+
+Customer shall indemnify and hold harmless Provider against all third-party claims arising from Customer's use of the services. In no event shall Provider's aggregate liability exceed the fees paid by Customer in the twelve months preceding the claim.
